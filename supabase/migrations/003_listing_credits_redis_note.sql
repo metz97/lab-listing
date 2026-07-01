@@ -1,0 +1,4 @@
+-- Paid listing credits are stored in Upstash Redis (see src/lib/listing-credits.ts).
+-- credit_balances / stripe_webhook_events tables are unused by the app; safe to drop if you created them earlier:
+-- drop table if exists credit_balances;
+-- drop table if exists stripe_webhook_events;
